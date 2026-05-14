@@ -1,8 +1,8 @@
 # 🔥 熔岩番剧库 LavaAnimeLib — 自部署 Docker 版
 
-> 基于 [LavaAnimeLibServerV2](https://github.com/MomijiNyan/LavaAnimeLibServerV2) 和 [LavaAnimeLibWeb](https://github.com/MomijiNyan/LavaAnimeLibWeb) 的 Docker 自部署版本。
+> 基于 [LavaAnimeLibServerV2](https://github.com/MagmaBlock/LavaAnimeLibServerV2) 和 [LavaAnimeLibWeb](https://github.com/MagmaBlock/LavaAnimeLibWeb) 的 Docker 自部署版本。
 >
-> 原作者：**MomijiNyan (紅葉喵)** / [GitHub](https://github.com/MomijiNyan)
+> 原作者：**MagmaBlock** / [GitHub](https://github.com/MagmaBlock)
 
 原项目 V2 不支持自行部署，本项目添加了完整的 Docker Compose 部署支持，适配 NAS / 家庭服务器环境。
 
@@ -478,9 +478,9 @@ LavaAnimeLib/
 
 ## 🙏 致谢
 
-- **[MomijiNyan (紅葉喵)](https://github.com/MomijiNyan)** — 原项目作者
-  - [LavaAnimeLibServerV2](https://github.com/MomijiNyan/LavaAnimeLibServerV2) — 后端
-  - [LavaAnimeLibWeb](https://github.com/MomijiNyan/LavaAnimeLibWeb) — 前端
+- **[MagmaBlock](https://github.com/MagmaBlock)** — 原项目作者
+  - [LavaAnimeLibServerV2](https://github.com/MagmaBlock/LavaAnimeLibServerV2) — 后端
+  - [LavaAnimeLibWeb](https://github.com/MagmaBlock/LavaAnimeLibWeb) — 前端
 - **[Bangumi 番组计划](https://bgm.tv/)** — 番剧元数据和封面图 API
 - **[AList](https://alist.nn.ci/)** — 文件管理器
 - **[Nuxt](https://nuxt.com/) / [Vue](https://vuejs.org/) / [Naive UI](https://www.naiveui.com/)** — 前端框架
