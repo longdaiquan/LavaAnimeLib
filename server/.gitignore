@@ -1,0 +1,4 @@
+.vscode/
+node_modules/
+common/config.js
+.env
